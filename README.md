@@ -6,16 +6,18 @@ I enjoy building **secure, scalable systems** and applying modern engineering pr
 ---
 
 ## 🔭 I’m currently working on:
+- **PageGenie (browser extension)** — The AI Copilot that synthesizes web content against your saved knowledge, generating notes and personalized quizzes for ultimate learning retention.  
 - **AI-Based Healthcare Assistant** (personal project) using React, Tailwind CSS, Daisy UI, React Router, Redux Toolkit, FastAPI, Node.js, Express, and MongoDB  
 - Exploring **Spring Boot + Redis** for scalable backend design  
-- Strengthening my knowledge in **system design & security**  
+- Strengthening my knowledge in **system design & security**
 
 ---
 
 ## 👯 I’m looking to collaborate on:
 - Backend development projects (Java Spring Boot, Node.js, Express.js)  
 - Open-source initiatives involving APIs, backend optimization, or real-time apps  
-- Frontend projects with React or integrating APIs  
+- Frontend projects with React or integrating APIs
+- Browser extension projects — especially UX, performance, or publishing to stores
 
 ---
 
@@ -23,7 +25,8 @@ I enjoy building **secure, scalable systems** and applying modern engineering pr
 - Building real-time systems using **WebSockets**  
 - **Cloud integration** with AWS or Firebase  
 - Enhancing my skills with WebSocket  
-- Improving cloud services integration, such as with AWS or Firebase  
+- Improving cloud services integration, such as with AWS or Firebase
+- Publishing and optimizing browser extensions (store requirements, review process, cross-browser compatibility)
 
 ---
 
@@ -42,6 +45,7 @@ I enjoy building **secure, scalable systems** and applying modern engineering pr
   - 🎵 **Music CMS** *(Internship Project @ ENIL/Gaana)*  
   - 🎫 **Digital Gate Pass System** *(Personal Project)*  
   - 🤝 **DevTinder** – a developer matchmaking platform *(Personal Project)*  
+  - 🧩 **PageGenie** — browser extension (current project)
 
 ---
 
@@ -63,6 +67,8 @@ I enjoy building **secure, scalable systems** and applying modern engineering pr
 ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
+![Chrome Extensions](https://img.shields.io/badge/Chrome_Extensions-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
