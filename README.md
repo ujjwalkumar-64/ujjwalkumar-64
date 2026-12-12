@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ujjwal-kumar-2aba15238"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:ujjwal3064@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/ujjwalkumar-64/ujjwalkumar-64/blob/main/Ujjwal_Kumar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-2C9AB7?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
   <a href="https://github.com/ujjwalkumar-64?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
 </p>
 
@@ -118,7 +119,7 @@ The work I enjoy most is making slow or failing systems fast and reliable: find 
 
 <p align="center">
   <b>Let's talk backend, performance or anything Java.</b><br/>
-  <a href="mailto:ujjwal3064@gmail.com">ujjwal3064@gmail.com</a>
+  <a href="mailto:ujjwal3064@gmail.com">ujjwal3064@gmail.com</a> · <a href="https://github.com/ujjwalkumar-64/ujjwalkumar-64/blob/main/Ujjwal_Kumar_Resume.pdf">📄 View my resume</a>
 </p>
 
 <p align="center">
