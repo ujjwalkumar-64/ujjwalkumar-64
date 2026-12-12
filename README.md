@@ -1,110 +1,52 @@
-# 💫 About Me
+# Hi, I'm Ujjwal 👋
 
-👋 Hi, I’m **Ujjwal Kumar** — a final-year Computer Science student passionate about **backend engineering** and **full-stack development**.  
-I enjoy building **secure, scalable systems** and applying modern engineering principles to real-world problems.
+**Backend Software Engineer at Solvei8**. I build Java services for a multi-tenant manufacturing analytics platform used by garment factories.
 
----
+I enjoy backend performance work most: finding the bottleneck, fixing it, and measuring the result.
 
-## 🔭 I’m currently working on:
-- **PageGenie (browser extension)** — The AI Copilot that synthesizes web content against your saved knowledge, generating notes and personalized quizzes for ultimate learning retention.  
-- **AI-Based Healthcare Assistant** (personal project) using React, Tailwind CSS, Daisy UI, React Router, Redux Toolkit, FastAPI, Node.js, Express, and MongoDB  
-- Exploring **Spring Boot + Redis** for scalable backend design  
-- Strengthening my knowledge in **system design & security**
+## What I work on
 
----
+- ⚡ **API performance:** cut a dashboard API from **15s to 729ms** by running independent downstream calls in parallel with `CompletableFuture`
+- 🛠️ **Production reliability:** fixed recurring report failures (HTTP 502) by narrowing Apache Druid queries, reducing returned data by **~97%**
+- 🗄️ **Configuration as data:** moved 101 hardcoded factory configurations to MongoDB, so business teams can change them without a deploy
+- 📊 **Observability:** debugging memory and GC issues in production with Grafana and Graylog
 
-## 👯 I’m looking to collaborate on:
-- Backend development projects (Java Spring Boot, Node.js, Express.js)  
-- Open-source initiatives involving APIs, backend optimization, or real-time apps  
-- Frontend projects with React or integrating APIs
-- Browser extension projects — especially UX, performance, or publishing to stores
+## Featured projects
 
----
+| Project | What it shows | Stack |
+| --- | --- | --- |
+| [E-commerce Microservices](https://github.com/ujjwalkumar-64/ecommerce-microservices) | Traced an Order API bottleneck with Zipkin; cut p95 latency from ~20s to 2.9s using Kafka async workflows (validated with k6) | Java, Spring Boot, Spring Cloud, Eureka, Kafka, PostgreSQL, Docker |
+| [Digital Gate Pass System](https://github.com/ujjwalkumar-64/Digital-Gate-Pass-System) · [Live](https://rgiptdigitalgatepass.netlify.app/) | Campus leave and entry-pass approvals with QR validation and real-time notifications | Node.js, React, PostgreSQL, Redis, WebSockets, Docker |
+| [Music Streaming Backend](https://github.com/ujjwalkumar-64/Streaming-and-Music-Content-Management-System) | JWT auth, role-based access control, Redis caching and rate limiting | Java, Spring Boot, MySQL, Redis |
 
-## 🤝 I’m looking for help with:
-- Building real-time systems using **WebSockets**  
-- **Cloud integration** with AWS or Firebase  
-- Enhancing my skills with WebSocket  
-- Improving cloud services integration, such as with AWS or Firebase
-- Publishing and optimizing browser extensions (store requirements, review process, cross-browser compatibility)
+## Tech stack
 
----
+**Languages**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-## 🌱 I’m currently learning:
-- **Advanced backend architectures** (microservices, security layers, scalable architecture, security best practices)  
-- **Speech-to-Text & Text-to-Speech** models  
-- **Spring Boot Security** & distributed caching strategies  
+**Backend**
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Play Framework](https://img.shields.io/badge/Play_Framework-92D13D?style=flat&logo=playframework&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 
----
+**Data**
+![Apache Druid](https://img.shields.io/badge/Apache_Druid-29F1FB?style=flat&logo=apachedruid&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 
-## 💬 Ask me about:
-- Full-stack development (React + Node.js / Spring Boot)  
-- Authentication, RBAC, and caching strategies  
-- Cybersecurity and digital forensics from my internship experience  
-- My projects:  
-  - 🎵 **Music CMS** *(Internship Project @ ENIL/Gaana)*  
-  - 🎫 **Digital Gate Pass System** *(Personal Project)*  
-  - 🤝 **DevTinder** – a developer matchmaking platform *(Personal Project)*  
-  - 🧩 **PageGenie** — browser extension (current project)
+**Tools**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat&logo=k6&logoColor=white)
 
----
+## Connect
 
-## ⚡ Fun fact:
-- I won **1st prize in Reel Craft** 🎬 and **2nd prize in UP Tourism Reel Challenge** during *Kaltarang 2K24*!  
-
----
-
-## 🌐 Connect With Me
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/ujjwal_6281/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ujjwal-kumar-2aba15238/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/UjjwalK38116882) 
----
-
-# 💻 Tech Stack
-
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/springboot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/springsecurity-%236DB33F.svg?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/apache_kafka-%232F2F2F.svg?style=for-the-badge&logo=apache-kafka&logoColor=%23F0A020)
-![OpenFeign](https://img.shields.io/badge/OpenFeign-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23336791.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Chrome Extensions](https://img.shields.io/badge/Chrome_Extensions-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
-![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-
----
-
-# 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=ujjwalkumar-64&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ujjwalkumar-64&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwalkumar-64&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
----
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ujjwalkumar-64&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ujjwalkumar-64&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-
-[![](https://visitcount.itsvg.in/api?id=ujjwalkumar-64&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Created with ❤️ using GPRM ( https://gprm.itsvg.in ) -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ujjwal-kumar-2aba15238)
+[![Email](https://img.shields.io/badge/Email-ujjwal3064%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ujjwal3064@gmail.com)
